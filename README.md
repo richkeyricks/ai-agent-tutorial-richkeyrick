@@ -31,7 +31,7 @@ Free teaser tutorial. Full version paid, hard work by RichKeyRick: $79 agent ski
 
 </div>
 
-<p align="center"><a href="https://github.com/richkeyricks/ai-agent-tutorial-richkeyrick"><img src="assets/star-this-repo.webp" width="72%" alt="Star this repo"></a></p>
+<p align="center"><a href="https://github.com/richkeyricks/ai-agent-tutorial-richkeyrick"><img src="https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-this-repo.webp" width="72%" alt="Star this repo"></a></p>
 
 ---
 
@@ -162,7 +162,7 @@ Original work by T. Ricky Husny (RichKeyRick). Keep attribution and link back.
 
 Research and building took a very long time, sleepless nights, coffee, electricity and internet costs. Please be generous: star and follow.
 
-<p align="center"><a href="https://github.com/richkeyricks/ai-agent-tutorial-richkeyrick"><img src="assets/star-months-of-nights.webp" width="72%" alt="Months of sleepless nights"></a></p>
+<p align="center"><a href="https://github.com/richkeyricks/ai-agent-tutorial-richkeyrick"><img src="https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-months-of-nights.webp" width="72%" alt="Months of sleepless nights"></a></p>
 
 Professional PDF guide: [docs/ai-agent-tutorial-richkeyrick-professional-guide.pdf](docs/ai-agent-tutorial-richkeyrick-professional-guide.pdf) | Company: [docs/COMPANY.md](docs/COMPANY.md)
 
